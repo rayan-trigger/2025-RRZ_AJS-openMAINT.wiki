@@ -71,3 +71,14 @@ volumes:
    ```powershell
    docker ps
    ```
+
+## 🌐 Accès à l’application
+
+- Ouvrez votre navigateur sur :  
+  👉 [http://localhost:8080/openmaint](http://localhost:8080/openmaint)  
+
+- Identifiants par défaut (si dataset démo chargé) :  
+  - **Utilisateur :** `admin`  
+  - **Mot de passe :** `admin`  
+
+---
